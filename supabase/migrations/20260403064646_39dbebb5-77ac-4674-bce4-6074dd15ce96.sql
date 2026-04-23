@@ -1,0 +1,1 @@
+ALTER TABLE public.feature_classes ADD COLUMN tags text NULL DEFAULT '';

@@ -1,0 +1,1 @@
+ALTER TABLE public.feature_classes ADD COLUMN service_type text DEFAULT 'Feature Class';
